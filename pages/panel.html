@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de socios | GymApp</title>
+  <link rel="stylesheet" href="../css/output.css">
+</head>
+<body class="min-h-screen bg-zinc-950 text-white">
+  <header class="border-b border-zinc-800">
+    <div class="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
+      <p class="text-2xl font-black tracking-tight text-lime-300">GymApp</p>
+      <button type="button" class="rounded-lg border border-zinc-500 px-3 py-2 text-sm hover:bg-zinc-800">
+        Cerrar sesión
+      </button>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-5xl px-4 py-8 sm:px-6">
+    <h1 class="text-3xl font-bold">Panel de socios</h1>
+
+    <div class="mt-6 grid gap-6 md:grid-cols-2 md:items-start">
+      <section class="rounded-2xl border border-zinc-700 bg-zinc-900 p-5">
+        <h2 class="text-xl font-bold">Inscribir socio</h2>
+
+        <form id="member-form" class="mt-4 grid gap-3">
+          <label for="name">Nombre completo</label>
+          <input id="name" name="name" type="text"
+            class="rounded-lg border border-zinc-500 bg-zinc-950 px-3 py-2">
+
+          <label for="document">Documento</label>
+          <input id="document" name="document" type="text" inputmode="numeric"
+            class="rounded-lg border border-zinc-500 bg-zinc-950 px-3 py-2">
+
+          <label for="birthDate">Fecha de nacimiento</label>
+          <input id="birthDate" name="birthDate" type="date"
+            class="rounded-lg border border-zinc-500 bg-zinc-950 px-3 py-2 scheme-dark">
+
+          <label for="plan">Plan</label>
+          <select id="plan" name="plan"
+            class="rounded-lg border border-zinc-500 bg-zinc-950 px-3 py-2">
+            <option value="">Selecciona un plan</option>
+            <option value="Mensual">Mensual</option>
+            <option value="Trimestral">Trimestral</option>
+            <option value="Anual">Anual</option>
+          </select>
+
+          <button type="button" class="mt-2 rounded-lg bg-lime-300 px-4 py-3 font-bold text-zinc-950 hover:bg-lime-200">
+            Inscribir socio
+          </button>
+        </form>
+      </section>
+
+      <section class="rounded-2xl border border-zinc-700 bg-zinc-900 p-5">
+        <h2 class="text-xl font-bold">Socios registrados</h2>
+        <div id="members-list" class="mt-4"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
