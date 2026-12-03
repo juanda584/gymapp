@@ -9,6 +9,19 @@ export async function getMembers() {
 
   return res.json()
 }
+export async function createMember(member) {
+  const res = await fetch(`${API_URL}/members`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(member)
+  })
+
+  if (!res.ok) {
+    throw new Error(`No se pudo inscribir al socio (HTTP ${res.status}).`)
+  }
+
+  return res.json()
+}
 export async function deleteMember(id) {
   const res = await fetch(`${API_URL}/members/${encodeURIComponent(id)}`, {
     method: "DELETE"
